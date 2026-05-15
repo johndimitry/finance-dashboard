@@ -1,36 +1,67 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Dashboard Financeiro
 
-## Getting Started
+Aplicacao web para controle de financas pessoais com visualizacao de receitas, despesas, saldo, previsao simples de gastos e categorizacao automatica de transacoes.
 
-First, run the development server:
+## Stack
+
+- Next.js
+- TypeScript
+- Tailwind CSS
+- Recharts
+- Lucide React
+
+## Funcionalidades
+
+- Dashboard com cards de receitas, despesas, saldo e previsao.
+- Grafico mensal comparando receitas e despesas.
+- Grafico de gastos por categoria.
+- Cadastro de novas transacoes.
+- Categorizacao automatica por regras de texto.
+- Busca por descricao ou categoria.
+- Dados mockados para facilitar estudo e evolucao.
+
+## Como Rodar
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Acesse:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```txt
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Estrutura Principal
 
-## Learn More
+```txt
+src/
+  app/
+    page.tsx
+    layout.tsx
+    globals.css
+  components/
+    FinanceDashboard.tsx
+    SummaryCards.tsx
+    ExpenseChart.tsx
+    CategoryChart.tsx
+    TransactionForm.tsx
+    TransactionsTable.tsx
+  data/
+    mock-transactions.ts
+  lib/
+    categorizer.ts
+    finance.ts
+    prediction.ts
+  types/
+    transaction.ts
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Proximas Melhorias
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Persistir transacoes com PostgreSQL e Prisma.
+- Adicionar login de usuario.
+- Criar importacao de CSV.
+- Trocar previsao por regressao linear.
+- Adicionar criptografia de dados sensiveis.
